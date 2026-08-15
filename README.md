@@ -1,6 +1,6 @@
 # 💳 Aplikasi Pencatatan Keuangan Pribadi (Streamlit)
 
-Aplikasi web interaktif sederhana untuk mencatat dan memantau arus kas pribadi (Pemasukan & Pengeluaran) menggunakan **Python**, **Streamlit**, dan **SQLite**.
+> 💡 **Hasil Demo Training Python**: Projek ini merupakan hasil demo dari kegiatan training Python terbaru yang membuktikan bahwa **cukup menggunakan 1 bahasa pemograman (Python)** untuk membangun aplikasi web utuh dari **backend hingga frontend** secara cepat dan efisien.
 
 ---
 
@@ -43,7 +43,7 @@ Aplikasi akan otomatis terbuka di browser pada alamat `http://localhost:8501`.
 ---
 
 ## 🛠️ Teknologi yang Digunakan
-- **Python 3**
-- **Streamlit** (Web Framework)
+- **Python 3** (Backend & Frontend)
+- **Streamlit** (Web UI Framework)
 - **Pandas** (Pengolahan Data)
 - **SQLite3** (Database Lokal)
